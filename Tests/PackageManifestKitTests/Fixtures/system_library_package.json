@@ -1,0 +1,72 @@
+{
+  "cLanguageStandard" : null,
+  "cxxLanguageStandard" : null,
+  "defaultLocalization" : null,
+  "dependencies" : [
+
+  ],
+  "name" : "SystemLibraryPackage",
+  "packageKind" : {
+    "root" : [
+      "/Users/developer/SystemLibraryPackage"
+    ]
+  },
+  "pkgConfig" : null,
+  "platforms" : [
+
+  ],
+  "products" : [
+
+  ],
+  "providers" : null,
+  "swiftLanguageVersions" : null,
+  "targets" : [
+    {
+      "dependencies" : [
+
+      ],
+      "exclude" : [
+
+      ],
+      "name" : "CSystemLibrary",
+      "packageAccess" : false,
+      "providers" : [
+        {
+          "brew" : [
+            [
+              "libfoo",
+              "libbar"
+            ]
+          ]
+        },
+        {
+          "apt" : [
+            [
+              "libfoo-dev"
+            ]
+          ]
+        },
+        {
+          "yum" : [
+            [
+              "libfoo-devel"
+            ]
+          ]
+        }
+      ],
+      "resources" : [
+
+      ],
+      "settings" : [
+
+      ],
+      "type" : "system"
+    }
+  ],
+  "toolsVersion" : {
+    "_version" : "6.0.0"
+  },
+  "traits" : [
+
+  ]
+}
